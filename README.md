@@ -1,5 +1,12 @@
 # pk-opencode-webui
 
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.**
+>
+> We built pk-opencode-webui so OpenCode could run behind reverse proxies and in Kubeflow Notebooks. Along the way we learned that the UI of a coding agent is a very personal choice that changes quickly: people want the client they already use, and those clients evolve every week. prokube's agent sandboxes no longer depend on any particular UI, so instead of porting this project to OpenCode 2 we are archiving it.
+>
+> The code stays available under its license, but there will be no further releases, fixes or security updates. Thank you to everyone who used it, reported issues and contributed.
+
 A feature-rich, prefix-aware Web UI for [OpenCode](https://github.com/anomalyco/opencode). Designed to work behind reverse proxies and in Kubeflow Notebooks -- but runs great anywhere.
 
 ![Active Session](docs/active-session.png)
